@@ -1,12 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  </head>
-  <body>
-    <main>
-        <h1>Welcome to My Website</h1>  
-    </main>
-  </body>
+    <title>Xenoworx Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            text-align: center;
+            padding: 40px;
+            background: #1e293b;
+            border-radius: 16px;
+            box-shadow: 0 0 25px rgba(0,0,0,.35);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 35px;
+            font-size: 1.1rem;
+        }
+
+        .projects {
+            text-align: left;
+            margin: 35px 0;
+        }
+
+        .projects h2 {
+            margin-bottom: 15px;
+            color: #60a5fa;
+        }
+
+        .project {
+            background: #0f172a;
+            padding: 18px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .project h3 {
+            margin-bottom: 6px;
+        }
+
+        .project p {
+            color: #cbd5e1;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 16px 32px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: .2s;
+        }
+
+        .button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #64748b;
+            font-size: .9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>XenoWorx Developer</h1>
+    <p class="subtitle">
+        Open-source developer creating lightweight Linux systems and low-level software.
+    </p>
+
+    <div class="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Condense Linux</h3>
+            <p>
+                A lightweight Linux distribution built completely from source,
+                focused on simplicity, performance, and full control over the system.
+            </p>
+        </div>
+    </div>
+
+    <a class="button" href="https://xenoworx-developer.github.io/condense.html">
+        Visit Condense Linux →
+    </a>
+
+    <footer>
+        © 2026 Xenoworx Developer
+    </footer>
+
+</div>
+
+</body>
 </html>
